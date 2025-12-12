@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <style>
+    @media (max-width: 412px) {
+      .text2 {
+        padding-top: 110px;
+      }
+      .btn {
+        margin-top: 20px;
+      }
+    }
+    .img1 {
+      background-image: url("assets/img1.jpg");
+      background-size: cover;
+    }
+    .img2 {
+      background-image: url("assets/img2.jpg");
+      background-size: cover;
+    }
+    .image {
+      position: relative;
+    }
+    .image::before {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      height: 0%;
+      width: 0%;
+    }
+    .image:hover::before {
+      box-shadow: 200px 300px 5px 200px rgba(0, 0, 0, 0.48) inset;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+  <body>
+    <div class="navbar w-full">
+      <div
+        class="text w-full h-[100px] shadow-lg lg:px-[50px] px-[30px] flex justify-between items-center"
+      >
+        <div class="left pl-[47px]">
+          <img
+            src="assets/madagascar-international-logo-png_seeklogo-184432.png"
+            class="w-[100px] object-cover"
+            alt=""
+          />
+        </div>
+        <div
+          class="right flex xl:gap-20 lg:gap-14 gap-10 items-center lg:flex-row flex-row-reverse"
+        >
+          <div class="links hidden lg:flex xl:gap-20 lg:gap-14 gap-10">
+            <a class="text-[blue] font-bold">HOME</a>
+            <a href="#">SHOP</a>
+            <a href="#">BLOG</a>
+            <a href="#">ABOUT</a>
+            <a href="#">CONTACT</a>
+          </div>
+          <div class="menu lg:hidden">
+            <i class="ri-menu-line text-[25px]"></i>
+          </div>
+          <div class="btn1 sm:flex gap-2.5 hidden">
+            <button
+              class="btn border-0 rounded-[50%] h-[30px] w-[30px] flex items-end pl-2 pt-2 justify-center bg-red-500 px-1"
+            >
+              <i class="ri-contacts-fill text-[18px]"></i>
+            </button>
+            <div class="login">Log In</div>
+          </div>
+          <i
+            class="ri-shopping-bag-2-fill text-[35px] text-[red] sm:flex hidden"
+          ></i>
+        </div>
+      </div>
+    </div>
+    <div class="herosec w-full relative">
+      <img
+        src="assets/84770f_a8ddca8d035d4eb4a87834fd3433dfad~mv2_d_3720_1816_s_2 (1).jpg"
+        class="sm:h-full xl:w-[92%] mx-auto h-[350px] object-cover"
+        alt=""
+      />
+      <h1
+        class="text absolute top-0 xl:text-7xl lg:text-6xl sm:text-4xl text-3xl text-[#0B0543] xl:pt-[100px] pt-[30px] xl:pl-[100px] sm:pl-[40px] pl-[10px]"
+      >
+        BECOME <br class="lg:block hidden" />
+        ONE WITH <br class="lg:block hidden" />
+        NATURE
+      </h1>
+      <h1
+        class="text2 absolute top-0 xl:pt-[330px] lg:pt-[230px] sm:pt-24 pt-18 xl:pl-[100px] sm:pl-[40px] pl-[10px] text-[#0c1129] text-[20px] lg:pt-0 pt-4"
+      >
+        Everything You Need for the Perfect <br class="sm:block hidden" />Travel
+        Experience
+      </h1>
+      <button
+        class="btn w-[150px] h-[40px] border-[#820909] bg-[#c00505] text-[white] absolute xl:top-[430px] lg:top-80 top-40 lg:mt-0 sm:mt-4 mt-0 xl:ml-[100px] sm:ml-[40px] ml-[10px]"
+      >
+        Shop Our Range
+      </button>
+    </div>
+    <div
+      class="mainimg flex items-center justify-center gap-10 pt-10 md:flex-row flex-col"
+    >
+      <div class="img1 px-[4vw] xl:w-[30%] md:w-[35%] w-full h-[400px]">
+        <h1 class="tx text-[white] text-4xl lg:pt-[80px] pt-10 w-[80%]">
+          GET READY FOR THE BIG CHILL
+        </h1>
+        <h3 class="tx2 text-[white] text-xl pt-5">
+          Our New Jackets and Vests Collection
+        </h3>
+        <button
+          class="btn1 w-[150px] h-[40px] border-[#820909] bg-[#c00505] text-[white] mt-[30px]"
+        >
+          Shop New Arrivals
+        </button>
+      </div>
+      <div class="img2 px-[4vw] xl:w-[60%] md:w-[55%] w-full h-[400px] w-[55%]">
+        <h1 class="tx text-[white] text-4xl lg:pt-[80px] pt-10">SLEEP UNDER</h1>
+        <h1 class="tx text-[white] text-4xl">THE STARS</h1>
+        <h3 class="tx2 text-[white] text-xl pt-5">
+          Special Tent Sale - 15% OFF All Tents
+        </h3>
+        <button
+          class="btn1 w-[150px] h-[40px] border-[#820909] bg-[#c00505] text-[white] mt-[30px]"
+        >
+          Shop New Arrivals
+        </button>
+      </div>
+    </div>
+    <div
+      class="herosec bg-[url(./assets/shoes.jpg)] 2xl:w-[92%] w-[100%] 2xl:mx-[75px] sm:w-[100%] h-[400px] bg-cover mt-[40px]"
+    >
+      <h1
+        class="tx3 text-4xl text-[white] xl:w-[20%] w-[70%] pt-[100px] ml-[49px] xl:ml-[150px]"
+      >
+        START PLANNING YOUR NEXT ADVENTURE
+      </h1>
+      <button
+        class="btn2 w-[150px] h-[40px] border-[#820909] bg-[#c00505] text-[white] mt-[40px] xl:ml-[150px] ml-[50px]"
+      >
+        Contact Us
+      </button>
+    </div>
+    <div
+      class="bg bg-[url(./assets/bg.jpg)] bg-cover w-[92%] mx-auto mt-[40px] flex flex-col justify-center"
+    >
+      <h1 class="tx4 text-4xl pt-[50px] text-[#0B0543] text-center">
+        GIVING BACK
+      </h1>
+      <div class="icn flex lg:gap-0 gap-10 mt-10 w-full flex-wrap">
+        <div
+          class="icn1 text-center lg:w-[33%] w-[100%] flex flex-col gap-4 items-center gap-[5px]"
+        >
+          <i class="ri-tree-line text-5xl text-[#05004a]"></i>
+          <h1 class="text-[#05004a] font-semibold text-[20px]">
+            Our Paperless Headquarters
+          </h1>
+          <p class="w-[60%] text-center text-[#0B0543]">
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font
+          </p>
+        </div>
+        <div
+          class="icn2 text-center lg:w-[33%] w-[100%] flex flex-col gap-4 items-center gap-[5px]"
+        >
+          <i class="ri-pulse-line text-5xl text-[#05004a]"></i>
+          <h1 class="text-[#05004a] font-semibold text-[20px]">
+            25 Rivers Cleaned Up
+          </h1>
+          <p class="w-[60%] text-center text-[#0B0543]">
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font
+          </p>
+        </div>
+        <div
+          class="icn3 text-center lg:w-[34%] w-[100%] flex flex-col gap-4 items-center gap-[5px]"
+        >
+          <i class="ri-arrow-up-double-line text-5xl text-[#05004a]0"></i>
+          <h1 class="text-[#05004a] font-semibold text-[20px]">
+            24 New Campaigns Launched
+          </h1>
+          <p class="w-[60%] text-center text-[#0B0543]">
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font
+          </p>
+        </div>
+      </div>
+
+      <div class="btn-1 text-center">
+        <button
+          class="btn1 w-[150px] h-[40px] bg-[#0B0543] text-[white] mt-[30px]"
+        >
+          Read More
+        </button>
+      </div>
+    </div>
+    <div
+      class="footer1 flex justify-center w-[100%] h-auto flex-col gap-10 my-25"
+    >
+      <h1 class="text-4xl pt-[100px] text-center">
+        OUR BEST-SELLING EQUIPMENT
+      </h1>
+      <div class="mainbox flex xl:flex-row flex-wrap mt-10">
+        <div
+          class="m-box group h-[600px] xl:w-[25%] sm:w-[50%] w-[100%] mx-auto gap-10 flex flex-col"
+        >
+          <div
+            class="part1 w-[100%] h-[90%] max-md:h-[60%] bg-[url(./assets/roll1.jpg)] bg-cover object-cover hover:bg-[url(./assets/roll2.jpg)]"
+          ></div>
+          <div class="pl-[20px] flex flex-col gap-2">
+            <span>I'm a product</span>
+            <div class="line1 w-[100%] h-[1px] bg-[gray]"></div>
+            <span class="font-bold text-[black]">$45.00</span>
+            <button
+              class="w-full py-2 bg-[#DB163A] text-[white] font-bold opacity-0 group-hover:opacity-[1]"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div
+          class="m-box group h-[600px] xl:w-[25%] sm:w-[50%] w-[95%] mx-auto gap-10 flex flex-col"
+        >
+          <div
+            class="part1 w-[100%] h-[90%] max-md:h-[60%] bg-[url(./assets/bag1.jpg)] bg-cover object-cover hover:bg-[url(./assets/bag2.jpg)]"
+          ></div>
+          <div class="pl-[20px] flex flex-col gap-2">
+            <span>I'm a product</span>
+            <div class="line1 w-[100%] h-[1px] bg-[gray]"></div>
+            <span class="font-bold text-[black]">$75.00</span>
+            <button
+              class="w-full py-2 bg-[#DB163A] text-[white] font-bold opacity-0 group-hover:opacity-[1]"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div
+          class="m-box group h-[600px] xl:w-[25%] sm:w-[50%] w-[95%] mx-auto gap-10 flex flex-col"
+        >
+          <div
+            class="part1 w-[100%] h-[90%] max-md:h-[60%] bg-[url(./assets/tant.jpg)] bg-cover object-cover hover:bg-[url(./assets/tant2.jpg)]"
+          >
+            <button
+              class="bg-[#DB163A] W-[150px] px-2 py-1 text-[white] font-bold"
+            >
+              Sale
+            </button>
+          </div>
+          <div class="pl-[20px] flex flex-col gap-2">
+            <span>I'm a product</span>
+            <div class="line1 w-[100%] h-[1px] bg-[gray]"></div>
+            <div>
+              <span class="font-bold text-[black]"><del>$120.00</del></span>
+              <span class="font-bold text-[black]">$102.00</span>
+            </div>
+            <button
+              class="w-full py-2 bg-[#DB163A] text-[white] font-bold opacity-0 group-hover:opacity-[1]"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div
+          class="m-box group h-[600px] xl:w-[25%] sm:w-[50%] w-[95%] mx-auto gap-10 flex flex-col"
+        >
+          <div
+            class="part1 w-[100%] max-md:h-[60%] h-[90%] bg-[url(./assets/j1.jpg)] bg-cover object-cover hover:bg-[url(./assets/j2.jpg)]"
+          >
+            <button
+              class="bg-[#DB163A] W-[150px] px-2 py-1 text-[white] font-bold"
+            >
+              New Arrival
+            </button>
+          </div>
+          <div class="pl-[20px] flex flex-col gap-2">
+            <span>I'm a product</span>
+            <div class="line1 w-[100%] h-[1px] bg-[gray]"></div>
+            <span class="font-bold text-[black]">$85.00</span>
+            <button
+              class="w-full py-2 bg-[#DB163A] text-[white] font-bold opacity-0 group-hover:opacity-[1]"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="btn4 text-center pb-7">
+        <button
+          class="bg-[#DB163A] px-[80px] py-1 text-[white] font-bold text-center"
+        >
+          Shop All
+        </button>
+      </div>
+    </div>
+    <div class="fotter3">
+      <h1 class="text-3xl pt-[50px] text-center">FOLLOW US #MADAGASCAR</h1>
+      <div
+        class="imgbox grid lg:grid-cols-4 mt-10 max-w-[1700px] mx-auto grid-cols-2"
+      >
+        <div class="image relative group">
+          <img class="w-full object-cover" src="assets/01.jpg" alt="" />
+          <div
+            class="imgdtl w-full absolute text-white top-0 h-full flex justify-center items-center opacity-0 group-hover:opacity-[1]"
+          >
+            <p class="text-center">
+              #wix, #website, #freewebsite, #websitetemplate, <br />
+              #wix.com
+            </p>
+          </div>
+        </div>
+        <div class="image relative group">
+          <img class="w-full object-cover" src="./assets/02.jpg" alt="" />
+          <div
+            class="imgdtl w-full absolute text-white top-0 h-full flex justify-center items-center opacity-0 group-hover:opacity-[1]"
+          >
+            <p class="text-center">
+              #wix, #website, #freewebsite, #websitetemplate, <br />
+              #wix.com
+            </p>
+          </div>
+        </div>
+        <div class="image relative group">
+          <img class="w-full object-cover" src="./assets/03.jpg" alt="" />
+          <div
+            class="imgdtl w-full absolute text-white top-0 h-full flex justify-center items-center opacity-0 group-hover:opacity-[1]"
+          >
+            <p class="text-center">
+              #wix, #website, #freewebsite, #websitetemplate, <br />
+              #wix.com
+            </p>
+          </div>
+        </div>
+        <div class="image relative group">
+          <img class="w-full object-cover" src="./assets/04.jpg" alt="" />
+          <div
+            class="imgdtl w-full absolute text-white top-0 h-full flex justify-center items-center opacity-0 group-hover:opacity-[1]"
+          >
+            <p class="text-center">
+              #wix, #website, #freewebsite, #websitetemplate, <br />
+              #wix.com
+            </p>
+          </div>
+        </div>
+      </div>
+    </div> 
+    <div
+      class="contact bg-[url(./assets/footer.jpg)] w-full py-20 mt-[50px] pt-[100px]"
+    >
+      <div class="footer-box flex justify-center gap-[100px] flex-wrap">
+        <div class="flex flex-col gap-10">
+          <h1 class="text-[white] text-3xl">MADAGASCAR</h1>
+          <span class="text-[white]">500 Terry Francine Street</span>
+          <span class="text-[white]">San Francisco, CA 94158</span>
+          <span class="text-[white]">Tel: 123-456-7890</span>
+          <span class="text-[white]">info@my-domain.com</span>
+        </div>
+        <div class="flex flex-col gap-10">
+          <h1 class="text-[white] text-3xl">Explore</h1>
+          <span class="text-[white]">Shop</span>
+          <span class="text-[white]">Contact</span>
+          <span class="text-[white]">Stockists</span>
+          <span class="text-[white]">About</span>
+        </div>
+        <div class="flex flex-col gap-10">
+          <h1 class="text-[white] text-3xl">Help</h1>
+          <span class="text-[white]">FAQ</span>
+          <span class="text-[white]">Shipping & returns </span>
+          <span class="text-[white]">Store Policy</span>
+          <span class="text-[white]">Payment Methods</span>
+        </div>
+        <div class="flex flex-col gap-10">
+          <h1 class="text-[white] text-3xl">Socials</h1>
+          <span class="text-[white]">Facebook</span>
+          <span class="text-[white]">X </span>
+          <span class="text-[white]">Instagram</span>
+          <span class="text-[white]">Pintrest</span>
+        </div>
+        <div class="flex flex-col gap-7">
+          <h1 class="text-[white] text-3xl">Newsletter</h1>
+          <span class="text-[white]">Get our news and updates</span>
+          <span class="text-[white]">Enter your email here*</span>
+          <input
+            type="text"
+            name=""
+            id=""
+            class="w-[200px] h-[40px] border border-[white]"
+          />
+          <div class="input flex gap-2 items-center">
+            <input type="checkbox" class="h-5 w-5" name="" id="" />
+            <span class="text-[white]"
+              >yes, subscribe me to your <br />
+              newsletter</span
+            >
+          </div>
+          <button class="bg-[#DB163A] W-[150px] px-2 py-1 text-[white] font-bold">
+            Submit
+          </button>
+        </div>
+      </div>
+      <div class="line2 w-[90%] h-[2px] mx-auto mt-10 bg-[gray]"></div>
+      <h1 class="text-white text-center mt-[40px]">©2035 by Madagascar. Powered and secured by Wix</h1>
+    </div>
+  </body>
+</html>
